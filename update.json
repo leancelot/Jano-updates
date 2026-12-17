@@ -1,6 +1,6 @@
 {
   "versionName": "0.10.0",
   "versionCode": 17,
-  "apkUrl": "https://raw.githubusercontent.com/leancelot/Jano-updates/main/Jano.apk",
+  "apkUrl": "https://github.com/leancelot/Jano-updates/releases/download/v0.10.0/Jano.apk",
   "notas": "Canal automatico de atualizacao, liquid glass, animacoes e gestos."
 }
